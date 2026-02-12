@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Poppins", cursive;
+    background-color: #f4f9f8;
+    color: #333;
+}
+
+.nav1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background-color: #5fa8d3;
+}
+.nav1 h1{
+    color: white;
+}
+
+.nav1 nav {
+    display: flex;
+    gap: 20px;
+
+}
+
+.nav1 header {
+    font-size: 20px;
+}
+
+.nav1 a {
+    color: aliceblue;
+    font-size: 18px;
+    text-decoration: none;
+
+}
+
+
+.upper{
+    border: 5px solid rgb(250, 250, 250);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 100px 20px;
+    background-color: #bcdfee;
+    margin-top: 6px;
+    text-align: center;
+}
+.upper h2{
+   font-size: 32px; 
+}
+.container{
+    border: 2px solid black;
+    display:flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 23px;
+    margin-left: 77px;
+    justify-content: center;
+    height: fit-content;
+ max-width: 1200px;
+
+}
+.box{
+    border: 2px solid black;
+    display: grid;
+    padding: 22px;
+    margin: 10px;
+}
+.mix{
+    display: grid;
+}
+.aside{
+    margin-top: 20px;
+}
+
+.review{
+   display: inline-block;      /* 👈 ek line me lane ka magic */
+  width: 250px;
+  border: 2px solid black;
+  padding: 15px;
+  margin-right: 15px;
+  vertical-align: top;
+  box-sizing: border-box;
+ min-height: 140px;  
+ text-align: center;
+ border-radius: 33px;
+}
+.review p {
+  margin: 0;
+  font-size: 14px;
+}
+footer{
+    margin-top: 60px;
+    text-align: center;
+}
+
+
