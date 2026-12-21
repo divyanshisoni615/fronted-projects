@@ -1,31 +1,372 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link href="./dist/output.css" rel="stylesheet">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Divyanshi Soni - Frontend Developer Portfolio">
+
+    <title>Divyanshi Soni | Frontend Developer</title>
+
+
+    <link rel="stylesheet" href="./dist/styles.css">
+
 </head>
-<body class="bg-slate-950 min-h-screen
-             flex items-center justify-center">
 
-    <div class="text-center">
+<body class="bg-dark-bg text-white">
 
-        <h1 class="text-5xl font-bold text-blue-400">
-            Divyanshi Soni
-        </h1>
+    <header class="fixed top-0 left-0 w-full z-50
+                   bg-dark-bg/85 backdrop-blur-xl
+                   border-b border-white/10">
 
-        <p class="text-slate-400 mt-4 text-xl">
-            Web Developer
-        </p>
+        <nav class="max-w-7xl mx-auto px-6 lg:px-10
+                    h-20 flex items-center justify-between">
 
-        <button class="bg-blue-600 text-white
-                       px-6 py-3 rounded-lg mt-6
-                       hover:bg-blue-500 transition">
-            Explore My Portfolio
-        </button>
+            <a href="#home"
+               class="text-2xl font-bold tracking-tight">
 
-    </div>
+                Divyanshi<span class="text-brand-400">.</span>
+
+            </a>
+
+
+
+            <div class="hidden md:flex items-center gap-8">
+
+                <a href="#home"
+                   class="text-sm font-medium text-brand-400">
+                    Home
+                </a>
+
+                <a href="#about"
+                   class="text-sm text-slate-400
+                          hover:text-white transition">
+                    About
+                </a>
+
+                <a href="#skills"
+                   class="text-sm text-slate-400
+                          hover:text-white transition">
+                    Skills
+                </a>
+
+                <a href="#projects"
+                   class="text-sm text-slate-400
+                          hover:text-white transition">
+                    Projects
+                </a>
+
+                <a href="#contact"
+                   class="text-sm text-slate-400
+                          hover:text-white transition">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <a href="./assets/resume.pdf"
+               download
+               class="hidden md:inline-flex items-center gap-2
+                      bg-brand-600 hover:bg-brand-500
+                      px-5 py-2.5 rounded-lg
+                      text-sm font-semibold transition">
+
+                Download CV <span>↗</span>
+
+            </a>
+
+
+
+            <button
+                id="menu-btn"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mobile-menu"
+                class="md:hidden text-2xl
+                       text-white hover:text-brand-400
+                       transition">
+
+                ☰
+
+            </button>
+
+        </nav>
+
+
+        <div id="mobile-menu"
+             class="hidden md:hidden
+                    border-t border-white/10
+                    bg-dark-card px-6 py-5">
+
+            <div class="flex flex-col gap-5">
+
+                <a href="#home" class="mobile-link text-brand-400">
+                    Home
+                </a>
+
+                <a href="#about"
+                   class="mobile-link text-slate-300 hover:text-brand-400">
+                    About
+                </a>
+
+                <a href="#skills"
+                   class="mobile-link text-slate-300 hover:text-brand-400">
+                    Skills
+                </a>
+
+                <a href="#projects"
+                   class="mobile-link text-slate-300 hover:text-brand-400">
+                    Projects
+                </a>
+
+                <a href="#contact"
+                   class="mobile-link text-slate-300 hover:text-brand-400">
+                    Contact
+                </a>
+
+                <a href="./assets/resume.pdf"
+                   download
+                   class="mobile-link text-brand-400">
+                    Download CV
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+   
+
+    <main>
+
+        <section id="home"
+                 class="relative min-h-screen
+                        flex items-center justify-center
+                        overflow-hidden px-6
+                        pt-28 pb-16">
+
+           
+            <div class="absolute inset-0 hero-glow
+                        pointer-events-none">
+            </div>
+
+
+          
+            <div class="absolute top-32 left-10
+                        w-40 h-40 bg-blue-600/10
+                        rounded-full blur-3xl
+                        pointer-events-none">
+            </div>
+
+
+
+            <div class="relative z-10
+                        max-w-4xl mx-auto text-center">
+
+
+        
+
+                <div class="animate-fade-up
+                            inline-flex items-center gap-2
+                            rounded-full border
+                            border-blue-400/20
+                            bg-blue-400/10
+                            px-4 py-2 mb-8">
+
+                    <span class="w-2 h-2 rounded-full
+                                 bg-blue-400 animate-pulse">
+                    </span>
+
+                    <span class="text-sm text-blue-300">
+                        Open to opportunities
+                    </span>
+
+                </div>
+
+
+
+                <p class="animate-fade-up delay-200
+                          text-slate-400
+                          text-lg mb-4">
+
+                    Hello, I'm
+
+                </p>
+
+
+            
+                <h1 class="animate-fade-up delay-200
+                           text-5xl sm:text-6xl
+                           md:text-8xl
+                           font-extrabold
+                           tracking-tight leading-tight">
+
+                    Divyanshi
+
+                    <span class="block
+                                 bg-gradient-to-r
+                                 from-blue-400
+                                 via-blue-500
+                                 to-indigo-500
+                                 bg-clip-text
+                                 text-transparent
+                                 text-glow">
+
+                        Soni.
+
+                    </span>
+
+                </h1>
+
+
+    
+
+                <h2 class="animate-fade-up delay-400
+                           text-xl sm:text-2xl
+                           md:text-3xl
+                           font-semibold
+                           text-slate-200 mt-6">
+
+                    Frontend Developer
+
+                </h2>
+
+
+                
+
+                <p class="animate-fade-up delay-400
+                          max-w-2xl mx-auto
+                          text-slate-400
+                          leading-8 mt-6
+                          text-base sm:text-lg">
+
+                    I create modern, responsive and
+                    user-friendly websites with clean code
+                    and creative ideas.
+
+                    Turning ideas into beautiful
+                    digital experiences.
+
+                </p>
+
+
+        
+
+                <div class="animate-fade-up delay-600
+                            flex flex-col sm:flex-row
+                            items-center justify-center
+                            gap-4 mt-10">
+
+
+                    <a href="#projects"
+                       class="primary-btn
+                              w-full sm:w-auto
+                              inline-flex justify-center
+                              items-center gap-2
+                              rounded-lg
+                              bg-brand-600
+                              px-7 py-4
+                              font-semibold text-white">
+
+                        Explore My Work
+
+                        <span>↗</span>
+
+                    </a>
+
+
+                    <a href="#contact"
+                       class="w-full sm:w-auto
+                              inline-flex justify-center
+                              items-center gap-2
+                              rounded-lg
+                              border border-slate-700
+                              px-7 py-4
+                              font-semibold
+                              text-slate-200
+                              hover:border-brand-400
+                              hover:text-brand-400
+                              transition">
+
+                        Let's Connect
+
+                    </a>
+
+                </div>
+
+
+
+                <div class="animate-fade-up delay-600
+                            flex items-center
+                            justify-center gap-8 mt-12">
+
+
+                    <a href="https://github.com/divyanshisoni615"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-slate-400
+                              hover:text-brand-400
+                              transition font-medium">
+
+                        GitHub ↗
+
+                    </a>
+
+
+                    <a href="https://linkedin.com/in/divyanshi-soni-a452b1322"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-slate-400
+                              hover:text-brand-400
+                              transition font-medium">
+
+                        LinkedIn ↗
+
+                    </a>
+
+                </div>
+
+
+
+
+                <a href="#about"
+                   class="inline-flex flex-col
+                          items-center gap-2
+                          mt-16 text-slate-500
+                          hover:text-brand-400 transition">
+
+                    <span class="text-xs
+                                 tracking-widest uppercase">
+
+                        Scroll to explore
+
+                    </span>
+
+                    <span class="text-2xl animate-bounce">
+                        ↓
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <script src="./js/script.js"></script>
 
 </body>
+
 </html>
